@@ -1,4 +1,4 @@
-<img width="1303" height="827" alt="图片2" src="https://github.com/user-attachments/assets/1c4699db-fe59-45f4-a662-70828e428106" />一个用于学习 Unity 客户端架构的 2D RPG Demo，覆盖 FSM、玩家控制、敌人 AI、战斗反馈、物品系统、UI 与存档系统。
+一个用于学习 Unity 客户端架构的 2D RPG Demo，覆盖 FSM、玩家控制、敌人 AI、战斗反馈、物品系统、UI 与存档系统。
 
 基于 Unity 的 2D RPG 学习项目，主要用于练习游戏客户端开发中的角色控制、战斗系统、状态机、敌人逻辑、UI、物品系统与存档系统模块。
 本项目参考 Udemy 课程 **The Ultimate Guide to Creating an RPG Game in Unity** 完成，并在学习过程中对代码结构、系统逻辑和功能链路进行了整理与理解。
